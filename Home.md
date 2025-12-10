@@ -1,1 +1,1 @@
-Welcome to the delightly-v2fork wiki!
+delightly-v2forkのコマンドなどを書いておこうと思います。
